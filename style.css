@@ -1,0 +1,217 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0 10px;
+  background-color: #fdfdfd;
+  color: #333;
+}
+
+/* Общие экраны */
+.screen {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 10px;
+}
+.hidden {
+  display: none;
+}
+
+/* Галерея проектов */
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 10px;
+  width: 100%;
+}
+
+.project-card {
+  background-color: #f7f7f7;
+  border-radius: 8px;
+  padding: 10px;
+  text-align: center;
+  cursor: pointer;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.project-card img {
+  width: 100%;
+  border-radius: 6px;
+}
+
+/* Кнопка создания проекта */
+.circle-btn {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background-color: #4f6fa8;
+  color: white;
+  font-size: 24px;
+  border: none;
+  cursor: pointer;
+}
+
+/* Главное меню в рабочем поле */
+#workScreen header {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  margin-bottom: 10px;
+}
+
+#backToGalleryBtn {
+  margin-bottom: 5px;
+  padding: 5px 10px;
+  border-radius: 4px;
+  border: none;
+  background-color: #4f6fa8;
+  color: white;
+  cursor: pointer;
+}
+
+/* Галерея бусин */
+.bead-options {
+  display: flex;
+  overflow-x: auto;
+  gap: 12px;
+  padding: 5px 0;
+}
+
+.bead-options::-webkit-scrollbar {
+  height: 6px;
+}
+.bead-options::-webkit-scrollbar-thumb {
+  background-color: #aaa;
+  border-radius: 3px;
+}
+
+.bead-pair {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  flex: 0 0 auto;
+}
+
+.bead-pair img {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  border: 2px solid transparent;
+  cursor: pointer;
+}
+
+.bead-pair img.selected {
+  border-color: #4f6fa8;
+}
+
+.bead-pair span {
+  font-size: 12px;
+  margin-top: 3px;
+  text-align: center;
+}
+
+/* Рабочее поле */
+#bracelet {
+  width: 100%;
+  height: 250px;
+  border: 1px solid #ccc;
+  background-color: #fafafa;
+  margin-top: 10px;
+}
+
+button {
+  padding: 6px 10px;
+  border-radius: 5px;
+  border: none;
+  background-color: #4f6fa8;
+  color: white;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #3a5580;
+}
+
+/* Счётчик и материалы */
+.bead-count, .info {
+  margin-top: 10px;
+}
+
+.bead-count ul, .info ul {
+  list-style: none;
+  padding: 0;
+}
+
+.bead-count li img {
+  width: 20px;
+  height: 20px;
+  margin-right: 4px;
+  vertical-align: middle;
+}
+/* Общий фон страницы */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #d0ebff; /* мягкий голубой фон */
+}
+
+/* Хедер */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
+  background: #4f6fa8; /* можно оставить чуть темнее для контраста */
+  color: white;
+  position: relative;
+}
+
+/* Плюсик для создания проекта */
+.plus-btn {
+  font-size: 22px;
+  background: linear-gradient(135deg, #a0c4ff, #bdb2ff); /* пастельный градиент */
+  color: white;
+  border: none;
+  border-radius: 50%;
+  width: 45px;
+  height: 45px;
+  cursor: pointer;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.15);
+  position: absolute;
+  top: 10px;
+  right: 10px; /* в угол */
+  transition: transform 0.2s;
+}
+
+.plus-btn:hover {
+  transform: scale(1.1);
+}
+
+/* Кнопки внутри экранов */
+button, #addBead, #addNewBeadBtn, #createProjectDoneBtn, #backToGalleryBtn {
+  padding: 6px 12px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  background: linear-gradient(135deg, #ffcbc1, #ffd6a5); /* пастельный градиент */
+  color: #333;
+  font-weight: bold;
+  transition: transform 0.1s, box-shadow 0.2s;
+}
+
+button:hover, #addBead:hover, #addNewBeadBtn:hover, #createProjectDoneBtn:hover, #backToGalleryBtn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+/* Рабочий экран */
+.workspace {
+  background: linear-gradient(135deg, #e0f7ff, #f0faff); /* мягкий градиент голубого */
+  border-radius: 15px;
+  padding: 15px;
+  margin-top: 10px;
+}

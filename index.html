@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Планировщик украшений</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>Планировщик украшений</h1>
+  <button id="createProjectBtn" class="plus-btn">➕</button>
+</header>
+
+<main class="layout">
+
+  <!-- Галерея проектов -->
+  <section id="projectGallery">
+    <h2>Галерея проектов</h2>
+    <div id="projectsGrid" class="projects-grid">
+      <!-- Тут будут карточки проектов -->
+    </div>
+  </section>
+
+  <!-- Экран создания проекта -->
+  <section id="createProjectScreen" class="hidden">
+    <h2>Новый проект</h2>
+    <label>Название:</label>
+    <input type="text" id="newProjectName" placeholder="Введите название проекта">
+    <label>Описание:</label>
+    <textarea id="newProjectDescription" placeholder="Введите описание проекта"></textarea>
+    <button id="createProjectDoneBtn">Готово</button>
+    <button id="backToGalleryBtn">Назад</button>
+  </section>
+
+  <!-- Экран работы с украшением -->
+  <section id="workScreen" class="hidden">
+    <div class="gallery">
+      <h2>Галерея бусин</h2>
+      <div class="bead-options">
+        <div class="bead-pair">
+          <img src="images/bead1.jpg" class="bead-thumb selected" data-src="images/bead1.jpg">
+          <span>Розовая</span>
+        </div>
+        <div class="bead-pair">
+          <img src="images/bead2.jpg" class="bead-thumb" data-src="images/bead2.jpg">
+          <span>Синяя</span>
+        </div>
+        <div class="bead-pair">
+          <img src="images/bead3.jpg" class="bead-thumb" data-src="images/bead3.jpg">
+          <span>Белая</span>
+        </div>
+      </div>
+
+      <div class="add-new-bead">
+        <h4>Добавить новую бусину</h4>
+        <input type="text" id="newBeadName" placeholder="Название бусины">
+        <input type="file" id="newBeadImage" accept="image/*">
+        <button id="addNewBeadBtn">Добавить в галерею</button>
+      </div>
+
+      <button id="addBead">➕ Добавить бусину на холст</button>
+    </div>
+
+    <div class="workspace">
+      <h2>Украшение</h2>
+      <svg id="bracelet" width="100%" height="300" viewBox="0 0 600 300">
+        <defs>
+          <clipPath id="beadClip">
+            <circle cx="0" cy="0" r="16" />
+          </clipPath>
+        </defs>
+      </svg>
+
+      <section class="bead-count">
+        <h3>Счётчик бусин:</h3>
+        <ul id="beadList"></ul>
+      </section>
+
+      <section class="materials">
+        <h3>Материалы</h3>
+        <ul id="materialList">
+          <li>Пока пусто</li>
+        </ul>
+      </section>
+    </div>
+  </section>
+
+</main>
+
+<script src="script.js" defer></script>
+</body>
+</html>
